@@ -1,2 +1,1 @@
-# New-Age
-Submission to the Kent Hackit May 2026 Hackathon. 
+[Link to the original Repository Page](https://github.com/spyder-8/Hackathon)
