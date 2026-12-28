@@ -1,9 +1,7 @@
 <h1>New Age - A Horror ARG</h1>
 
 <h2>Description</h2>
-An interactive "Alternative Reality Game". Follows the story of Katherine, as you find an abandoned, "haunted" game she seemingly left behind. Utilizes several different coding languages and hardware, including a modified Raspberry Pi (Referred to as a KePoCo).
-
-Features complex word puzzles, ciphers, spectrogram puzzles, and more. Decipher clues and follow the trail as it leads you to the truth of why the game was really abandoned.
+An interactive "Alternative Reality Game". Follows the story of Katherine, as you find an abandoned, "haunted" game she seemingly left behind. Utilizes several different coding languages and hardware, including a modified Raspberry Pi (Referred to as a KePoCo). Features complex word puzzles, ciphers, spectrogram puzzles, and more. Decipher clues and follow the trail as it leads you to the truth of why the game was really abandoned.
 <br />
 
 
@@ -29,11 +27,11 @@ The abandoned game: <br/>
 <br />
 <br />
 First Google Drive:  <br/>
-<img src="https://i.postimg.cc/CLCMKz9r/Screenshot-2026-12-28-153844.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.postimg.cc/CLCMKz9r/Screenshot-2026-12-28-153844.png" height="80%" width="80%" alt="First Google Driv"/>
 <br />
 <br />
 Katherine's Diary: <br/>
-<img src="https://i.postimg.cc/3J35n9bp/Screenshot-2026-12-28-154030.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.postimg.cc/3J35n9bp/Screenshot-2026-12-28-154030.png" height="80%" width="80%" alt="Katherine's Diary"/>
 <br />
 
 <h2>Note:</h2>
